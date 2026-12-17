@@ -15,10 +15,10 @@ Completa las claves en `.env`; la aplicación se abre en `http://localhost:8501`
 Las variables principales son:
 
 ```env
-OPENAI_API_KEY=tu_clave_de_openai
+OPENAI_API_KEY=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
 OPENAI_MODEL=gpt-4o
-TAVILY_API_KEY=tu_clave_de_tavily
-FRED_API_KEY=tu_clave_de_fred
+TAVILY_API_KEY=tvly-rJQ8w-9GiNLoYstwZkO6V4IDMhcHPR3WKd0hqnlnRnxHY67Q
+FRED_API_KEY=fd4703cbb23115045520af72a526a9b9
 DATA_PROVIDER=yfinance
 ```
 
